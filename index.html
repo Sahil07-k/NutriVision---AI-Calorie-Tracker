@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NutriVision - Calorie Tracker</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i id="themeIcon" class="fas fa-moon theme-icon"></i>
+      </button>
+      <h1>NutriVision</h1>
+      <p>Snap or upload a food image for instant analysis</p>
+    </div>
+
+    <div class="upload-section">
+      <div class="button-group">
+        <button class="action-btn" onclick="document.getElementById('imageInput').click()">
+          <i class="fas fa-upload"></i> Upload Image
+        </button>
+        <button class="action-btn" onclick="alert('Camera feature coming soon!')">
+          <i class="fas fa-camera"></i> Take Photo
+        </button>
+      </div>
+      <input type="file" id="imageInput" accept="image/*" hidden>
+      <img id="imagePreview" alt="Food preview">
+      <div class="loader" id="loader"></div>
+    </div>
+
+    <div class="results" id="resultsContainer"></div>
+  </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
